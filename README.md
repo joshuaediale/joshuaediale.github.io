@@ -8,6 +8,10 @@ Test address: https://joshuaediale.github.io/
 - `site.js` runs the phone menu, the YouTube player and the contact form. The form opens WhatsApp with the message filled in.
 - `tools/` holds the script that made the copy.
 
+## Portfolio
+
+`portfolio/` is the one-page AI portfolio, at https://joshuaediale.github.io/portfolio/. It is separate from the Hostinger copy: keep it when the main site returns to Hostinger.
+
 ## Go live (by 7 January 2027)
 
 1. In the repo's Settings > Pages, set the custom domain to `joshuaediale.com`.
