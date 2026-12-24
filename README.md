@@ -17,6 +17,10 @@ Test address: https://joshuaediale.github.io/
 3. Leave `blog`, `jcos`, MX, SPF, DKIM and the nameservers alone.
 4. Turn on Enforce HTTPS once GitHub has made the certificate.
 
+## Email (before 8 January 2027)
+
+The domain mailbox is on a free Hostinger trial that ends with the hosting on 8 January. That also stops its forwarding and the blog's welcome emails. Before then, either upgrade the mailbox or back it up and move to a free forwarding service.
+
 ## Return to Hostinger
 
 1. Renew the hosting plan. Hostinger restores an expired plan only within 30 days of 8 January, so 7 February 2027 is the last day. Email is not part of that restore.
