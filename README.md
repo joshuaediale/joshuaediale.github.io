@@ -12,13 +12,15 @@ Test address: https://joshuaediale.github.io/
 
 The AI portfolio lives in its own repo, `joshuaediale/portfolio`, at https://portfolio.joshuaediale.com/. Leave the `portfolio` DNS record alone when moving the main site.
 
+The JEMI portfolio lives in its own repo, `joshuaediale/jemi-portfolio`, at https://jemi.joshuaediale.com/. Leave the `jemi` DNS record alone too. It is separate from the `/jemi` page on this site.
+
 ## Go live (by 7 January 2027)
 
 1. In the repo's Settings > Pages, set the custom domain to `joshuaediale.com`.
 2. In Hostinger > Domains > DNS, change only the records for `@` and `www`. Write down the old values first.
    - `@` A records: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
    - `www` CNAME: joshuaediale.github.io
-3. Leave `blog`, `jcos`, `portfolio`, MX, SPF, DKIM and the nameservers alone.
+3. Leave `blog`, `jcos`, `portfolio`, `jemi`, MX, SPF, DKIM and the nameservers alone.
 4. Turn on Enforce HTTPS once GitHub has made the certificate.
 
 ## Email (before 8 January 2027)
